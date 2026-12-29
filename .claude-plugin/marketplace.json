@@ -5,7 +5,7 @@
     {
       "name": "parallel-kit",
       "source": {"source": "github", "repo": "tdarenkov/parallel-kit"},
-      "description": "Parallel, set up for agents: one lookup that keeps web excerpts out of your context, a router to the right Parallel tool, briefs for paid runs, and a guard so subagents can search but cannot spend. After install, run /parallel-kit:setup"
+      "description": "Parallel, set up for agents: a lookup agent that searches and reads until it can answer, and deep research when that isn't enough, on your yes, with its claims checked at their sources. After install, run /parallel-kit:setup"
     }
   ]
 }
